@@ -1,0 +1,13 @@
+query ReportFights($code: String!) {
+    reportData {
+        report(code: $code) {
+            fights {
+                id,
+                encounterID,
+                difficulty,
+                startTime,
+                endTime
+            }
+        }
+    }
+}

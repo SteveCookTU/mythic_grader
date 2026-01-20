@@ -1,0 +1,9 @@
+query HealingEvents($code: String!, $ability: Float!, $fightIDs: [Int!]!) {
+    reportData {
+        report(code: $code) {
+            events(abilityID: $ability, fightIDs: $fightIDs, dataType: Healing) {
+                data
+            }
+        }
+    }
+}

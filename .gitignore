@@ -1,0 +1,4 @@
+/target
+/graphql.config.yml
+/.env
+.idea

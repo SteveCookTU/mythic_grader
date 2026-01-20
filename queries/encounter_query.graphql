@@ -1,0 +1,7 @@
+query EncounterName($id: Int!) {
+    worldData {
+        encounter(id: $id) {
+            name
+        }
+    }
+}

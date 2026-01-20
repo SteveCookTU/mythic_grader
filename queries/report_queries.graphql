@@ -1,0 +1,19 @@
+query ReportTables($code: String!, $fights: [Int!]!, $wipeCutoff: Int!){
+    reportData {
+        damage_done: report(code: $code) {
+            table(fightIDs: $fights, dataType: DamageDone, wipeCutoff: $wipeCutoff)
+        }
+        damage_taken: report(code: $code) {
+            table(fightIDs: $fights, dataType: DamageTaken, viewOptions: 38, wipeCutoff: $wipeCutoff)
+        }
+        healing_done: report(code: $code) {
+            table(fightIDs: $fights, dataType: Healing, wipeCutoff: $wipeCutoff)
+        }
+        deaths: report(code: $code) {
+            table(fightIDs: $fights, dataType: Deaths, wipeCutoff: $wipeCutoff)
+        }
+        players: report(code: $code) {
+            playerDetails(fightIDs: $fights)
+        }
+    }
+}
